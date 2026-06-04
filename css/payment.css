@@ -1,0 +1,1578 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f5f7fb;
+  color: #1e293b;
+  padding: 2rem 1.5rem;
+  min-height: 100vh;
+}
+
+.back-button {
+  position: fixed;
+  top: 16px;
+  left: 20px;
+  z-index: 99;
+}
+
+.back-button a {
+  background: rgba(255, 255, 255, 0.95);
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #b91c2c;
+  font-size: 18px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: 0.2s;
+  font-style: none;
+  list-style: none;
+}
+
+.payment-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.brand-header {
+  margin-bottom: 20px;
+}
+
+.brand-logo-img {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+}
+
+.venue-card {
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.venue-header h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.venue-rating {
+  font-size: 0.85rem;
+  color: #f59e0b;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.venue-rating .dot {
+  color: #94a3b8;
+  margin: 0 2px;
+}
+
+.venue-rating span:last-child {
+  color: #64748b;
+}
+
+.court-section {
+  margin-top: 24px;
+}
+
+.court-info h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 12px;
+}
+
+.schedule-item {
+  background: #f8fafc;
+  border-radius: 20px;
+  padding: 16px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.schedule-detail {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+.schedule-detail i {
+  color: #b91c2c;
+  font-size: 1rem;
+}
+
+.price-tag {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #b91c2c;
+}
+
+.add-schedule-btn {
+  width: 100%;
+  background: transparent;
+  border: 1px dashed #cbd5e1;
+  border-radius: 16px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #b91c2c;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.add-schedule-btn:hover {
+  background: #fff1f2;
+  border-color: #b91c2c;
+}
+
+.payment-right {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.voucher-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 16px 20px;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: 1px solid #e2e8f0;
+}
+
+.voucher-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #334155;
+  font-weight: 500;
+}
+
+.voucher-header i:first-child {
+  color: #b91c2c;
+  font-size: 1.1rem;
+}
+
+.voucher-header i:last-child {
+  margin-left: auto;
+  color: #94a3b8;
+  font-size: 0.8rem;
+}
+
+.voucher-card:hover {
+  border-color: #b91c2c;
+  background: #fffafb;
+}
+
+.payment-card {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 20px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+}
+
+.payment-card h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #64748b;
+  margin-bottom: 16px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+  font-size: 0.95rem;
+  color: #334155;
+}
+
+.row span:first-child {
+  color: #64748b;
+}
+
+.total {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #e2e8f0;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.total .total-amount {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #b91c2c;
+}
+
+.payment-method-card {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 20px;
+}
+
+.method-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 16px;
+  font-size: 0.95rem;
+}
+
+.method-header i {
+  color: #b91c2c;
+}
+
+.method-detail {
+  background: #f1f5f9;
+  border-radius: 18px;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.method-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+}
+
+.method-label i {
+  color: #22c55e;
+}
+
+.method-price {
+  font-weight: 800;
+  color: #b91c2c;
+  font-size: 1.1rem;
+}
+
+.policy-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.85rem;
+  color: #64748b;
+  cursor: pointer;
+}
+
+.policy-card i:first-child {
+  color: #3b82f6;
+}
+
+.policy-card i:last-child {
+  margin-left: auto;
+  font-size: 0.7rem;
+}
+
+/* Tombol Bayar */
+.pay-btn {
+  background: linear-gradient(105deg, #b91c2c 0%, #a11725 100%);
+  border: none;
+  color: white;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 16px;
+  border-radius: 60px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: all 0.25s;
+  margin-top: 8px;
+}
+
+.pay-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(185, 28, 44, 0.3);
+}
+
+.confirm-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.25s;
+}
+
+.confirm-overlay.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.confirm-box {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.96);
+  background: white;
+  width: 90%;
+  max-width: 400px;
+  border-radius: 36px;
+  padding: 28px 24px;
+  text-align: center;
+  z-index: 1001;
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.25s cubic-bezier(0.2, 0.9, 0.5, 1.1);
+  box-shadow: 0 30px 50px rgba(0, 0, 0, 0.2);
+}
+
+.confirm-box.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.confirm-box i {
+  font-size: 3.5rem;
+  color: #b91c2c;
+  background: #fff0f2;
+  padding: 16px;
+  border-radius: 60px;
+  margin-bottom: 16px;
+}
+
+.confirm-box h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.confirm-box p {
+  color: #475569;
+  margin-bottom: 24px;
+  font-size: 0.95rem;
+}
+
+.confirm-actions {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 0;
+}
+
+.cancel-btn, .confirm-btn {
+  flex: 1;
+  padding: 12px;
+  border-radius: 50px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.cancel-btn {
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+.cancel-btn:hover {
+  background: #e2e8f0;
+}
+
+.confirm-btn {
+  background: #b91c2c;
+  color: white;
+}
+
+.confirm-btn:hover {
+  background: #991b1b;
+}
+
+.loading-icon-area {
+  margin-top: 20px;
+  margin-bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+}
+
+.loading-icon {
+  font-size: 1rem;
+  color: #b91c2c;
+  animation: spinIcon 0.7s linear infinite;
+}
+
+@keyframes spinIcon {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.loading-text-icon {
+  font-size: 0.75rem;
+  color: #b91c2c;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+.toast-notification {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%) translateY(100px);
+  background: #1e293b;
+  color: white;
+  padding: 0;
+  border-radius: 60px;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.2);
+  z-index: 3000;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  min-width: 280px;
+  max-width: 380px;
+}
+
+.toast-notification.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+}
+
+.toast-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+}
+
+.toast-icon {
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.toast-message {
+  font-size: 0.85rem;
+  font-weight: 500;
+  flex: 1;
+}
+
+.toast-notification.success .toast-icon { color: #22c55e; }
+.toast-notification.info .toast-icon { color: #3b82f6; }
+.toast-notification.warning .toast-icon { color: #f59e0b; }
+
+.success-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(6px);
+  z-index: 2000;
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.25s;
+}
+
+.success-overlay.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.success-box {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.92);
+  background: white;
+  width: 88%;
+  max-width: 360px;
+  border-radius: 32px;
+  z-index: 2001;
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.3s cubic-bezier(0.2, 0.9, 0.5, 1.1);
+  box-shadow: 0 30px 50px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+.success-box.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.receipt-header {
+  padding: 16px 20px;
+  background: #ffffff;
+  border-bottom: 1px solid #f1f5f9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.receipt-header h2 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #b91c2c;
+}
+
+.close-receipt {
+  background: #f1f5f9;
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  color: #64748b;
+  transition: all 0.2s;
+}
+
+.close-receipt:hover {
+  background: #e2e8f0;
+  color: #b91c2c;
+}
+
+.receipt-body {
+  padding: 16px 20px 20px;
+}
+
+.receipt-logo {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.receipt-logo-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.receipt-logo-img {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+.receipt-logo h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.receipt-logo p {
+  font-size: 0.7rem;
+  color: #64748b;
+}
+
+.receipt-info {
+  background: #f8fafc;
+  border-radius: 18px;
+  padding: 12px 14px;
+  margin: 14px 0;
+}
+
+.receipt-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 0.75rem;
+}
+
+.receipt-row:last-child {
+  margin-bottom: 0;
+}
+
+.receipt-row span {
+  color: #64748b;
+}
+
+.receipt-row strong {
+  color: #1e293b;
+  font-weight: 600;
+  text-align: right;
+}
+
+.receipt-items {
+  margin: 12px 0;
+}
+
+.receipt-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  font-size: 0.8rem;
+  border-bottom: 1px dashed #e2e8f0;
+}
+
+.receipt-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 12px 0;
+  border-top: 2px dashed #cbd5e1;
+  margin-top: 6px;
+}
+
+.receipt-total span {
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.receipt-total strong {
+  font-size: 1.2rem;
+  color: #b91c2c;
+}
+
+.receipt-footer {
+  background: #f0fdf4;
+  border-radius: 18px;
+  padding: 12px;
+  text-align: center;
+  margin-top: 14px;
+}
+
+.receipt-footer i {
+  font-size: 1.5rem;
+  color: #16a34a;
+}
+
+.receipt-footer h4 {
+  font-size: 0.85rem;
+  color: #15803d;
+  margin-top: 4px;
+}
+
+.receipt-footer p {
+  font-size: 0.7rem;
+  color: #166534;
+}
+
+.receipt-actions {
+  display: flex;
+  gap: 12px;
+  padding: 0 20px 20px;
+}
+
+.print-btn, .done-btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 40px;
+  font-weight: 600;
+  font-size: 0.8rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: all 0.2s;
+}
+
+.print-btn {
+  background: white;
+  border: 1px solid #b91c2c;
+  color: #b91c2c;
+}
+
+.print-btn:hover {
+  background: #fff1f2;
+}
+
+.done-btn {
+  background: #b91c2c;
+  border: none;
+  color: white;
+}
+
+.done-btn:hover {
+  background: #991b1b;
+}
+
+@media (max-width: 900px) {
+  .payment-container {
+    grid-template-columns: 1fr;
+  }
+  
+  body {
+    padding: 1rem;
+  }
+  
+  .success-box {
+    max-width: 340px;
+  }
+  
+  .toast-notification {
+    min-width: 260px;
+    max-width: 320px;
+    bottom: 20px;
+  }
+}
+
+@media (min-width: 901px) and (max-width: 1024px) {
+  .payment-container {
+    gap: 20px;
+  }
+  
+  .venue-card {
+    padding: 20px;
+  }
+  
+  .schedule-item {
+    padding: 14px 16px;
+  }
+  
+  .payment-card, .payment-method-card {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 900px) {
+  body {
+    padding: 1rem;
+  }
+  
+  .payment-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .brand-header {
+    margin-bottom: 16px;
+  }
+  
+  .brand-logo-img {
+    height: 35px;
+  }
+  
+  .venue-card {
+    padding: 18px;
+    border-radius: 24px;
+  }
+  
+  .venue-header h2 {
+    font-size: 1.3rem;
+  }
+  
+  .court-section {
+    margin-top: 20px;
+  }
+  
+  .court-info h3 {
+    font-size: 1rem;
+    margin-bottom: 10px;
+  }
+  
+  .schedule-item {
+    padding: 12px 14px;
+    margin-bottom: 12px;
+  }
+  
+  .schedule-detail {
+    gap: 8px;
+    font-size: 0.85rem;
+  }
+  
+  .price-tag {
+    font-size: 1rem;
+  }
+  
+  .add-schedule-btn {
+    padding: 10px;
+    font-size: 0.85rem;
+  }
+  
+  .voucher-card, .payment-card, .payment-method-card {
+    padding: 16px;
+  }
+  
+  .payment-card h3 {
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+  }
+  
+  .row {
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+  }
+  
+  .total .total-amount {
+    font-size: 1.1rem;
+  }
+  
+  .method-header {
+    margin-bottom: 12px;
+    font-size: 0.9rem;
+  }
+  
+  .method-detail {
+    padding: 12px;
+  }
+  
+  .method-price {
+    font-size: 1rem;
+  }
+  
+  .policy-card {
+    padding: 12px 16px;
+    font-size: 0.8rem;
+  }
+  
+  .pay-btn {
+    padding: 14px;
+    font-size: 0.95rem;
+  }
+  
+  .confirm-box {
+    max-width: 360px;
+    padding: 24px 20px;
+  }
+  
+  .confirm-box i {
+    font-size: 3rem;
+    padding: 14px;
+  }
+  
+  .confirm-box h2 {
+    font-size: 1.3rem;
+  }
+  
+  .confirm-box p {
+    font-size: 0.85rem;
+  }
+  
+  .cancel-btn, .confirm-btn {
+    padding: 10px;
+  }
+}
+
+
+@media (min-width: 481px) and (max-width: 768px) {
+  body {
+    padding: 0.85rem;
+  }
+  
+  .payment-container {
+    gap: 16px;
+  }
+  
+  .brand-logo-img {
+    height: 32px;
+  }
+  
+  .venue-card {
+    padding: 16px;
+    border-radius: 20px;
+  }
+  
+  .venue-header h2 {
+    font-size: 1.2rem;
+  }
+  
+  .venue-rating {
+    font-size: 0.8rem;
+  }
+  
+  .court-info h3 {
+    font-size: 0.95rem;
+  }
+  
+  .schedule-item {
+    padding: 10px 12px;
+  }
+  
+  .schedule-detail {
+    gap: 6px;
+    font-size: 0.8rem;
+  }
+  
+  .schedule-detail i {
+    font-size: 0.85rem;
+  }
+  
+  .price-tag {
+    font-size: 0.95rem;
+  }
+  
+  .add-schedule-btn {
+    padding: 8px;
+    font-size: 0.8rem;
+  }
+  
+  .voucher-card, .payment-card, .payment-method-card {
+    padding: 14px;
+    border-radius: 18px;
+  }
+  
+  .voucher-header {
+    gap: 10px;
+    font-size: 0.85rem;
+  }
+  
+  .row {
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+  }
+  
+  .total {
+    margin-top: 10px;
+    padding-top: 10px;
+  }
+  
+  .total .total-amount {
+    font-size: 1rem;
+  }
+  
+  .method-detail {
+    padding: 10px;
+  }
+  
+  .method-label {
+    gap: 8px;
+    font-size: 0.85rem;
+  }
+  
+  .method-price {
+    font-size: 0.95rem;
+  }
+  
+  .policy-card {
+    padding: 10px 14px;
+  }
+  
+  .pay-btn {
+    padding: 12px;
+    font-size: 0.9rem;
+  }
+  
+  .confirm-box {
+    max-width: 340px;
+    padding: 20px 18px;
+    border-radius: 28px;
+  }
+  
+  .confirm-box i {
+    font-size: 2.8rem;
+    padding: 12px;
+    margin-bottom: 12px;
+  }
+  
+  .confirm-box h2 {
+    font-size: 1.2rem;
+  }
+  
+  .confirm-box p {
+    font-size: 0.8rem;
+    margin-bottom: 20px;
+  }
+  
+  .cancel-btn, .confirm-btn {
+    padding: 10px;
+    font-size: 0.85rem;
+  }
+  
+  .success-box {
+    max-width: 320px;
+  }
+  
+  .receipt-header {
+    padding: 14px 16px;
+  }
+  
+  .receipt-header h2 {
+    font-size: 1.2rem;
+  }
+  
+  .receipt-body {
+    padding: 14px 16px;
+  }
+  
+  .receipt-logo-img {
+    width: 55px;
+    height: 55px;
+  }
+  
+  .receipt-logo h3 {
+    font-size: 0.9rem;
+  }
+  
+  .receipt-info {
+    padding: 10px 12px;
+  }
+  
+  .receipt-row {
+    font-size: 0.7rem;
+  }
+  
+  .receipt-item {
+    font-size: 0.75rem;
+    padding: 6px 0;
+  }
+  
+  .receipt-total strong {
+    font-size: 1rem;
+  }
+  
+  .receipt-footer i {
+    font-size: 1.3rem;
+  }
+  
+  .receipt-footer h4 {
+    font-size: 0.8rem;
+  }
+  
+  .receipt-footer p {
+    font-size: 0.65rem;
+  }
+  
+  .print-btn, .done-btn {
+    padding: 8px;
+    font-size: 0.75rem;
+  }
+  
+  .toast-notification {
+    min-width: 240px;
+    max-width: 300px;
+  }
+  
+  .toast-content {
+    padding: 10px 16px;
+  }
+  
+  .toast-message {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 0.75rem;
+  }
+  
+  .back-button {
+    top: 10px;
+    left: 12px;
+  }
+  
+  .back-button a {
+    width: 34px;
+    height: 34px;
+    font-size: 16px;
+  }
+  
+  .payment-container {
+    gap: 14px;
+  }
+  
+  .brand-logo-img {
+    height: 28px;
+  }
+  
+  .venue-card {
+    padding: 14px;
+    border-radius: 18px;
+  }
+  
+  .venue-header h2 {
+    font-size: 1.1rem;
+    margin-bottom: 4px;
+  }
+  
+  .venue-rating {
+    font-size: 0.75rem;
+    gap: 4px;
+  }
+  
+  .court-section {
+    margin-top: 16px;
+  }
+  
+  .court-info h3 {
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+  }
+  
+  .schedule-item {
+    padding: 8px 10px;
+    margin-bottom: 10px;
+    border-radius: 16px;
+  }
+  
+  .schedule-detail {
+    gap: 5px;
+    font-size: 0.75rem;
+  }
+  
+  .schedule-detail i {
+    font-size: 0.8rem;
+  }
+  
+  .price-tag {
+    font-size: 0.85rem;
+  }
+  
+  .add-schedule-btn {
+    padding: 8px;
+    font-size: 0.75rem;
+    border-radius: 14px;
+  }
+  
+  .voucher-card {
+    padding: 12px;
+    border-radius: 16px;
+  }
+  
+  .voucher-header {
+    gap: 8px;
+    font-size: 0.8rem;
+  }
+  
+  .voucher-header i:first-child {
+    font-size: 0.9rem;
+  }
+  
+  .payment-card, .payment-method-card {
+    padding: 12px;
+    border-radius: 16px;
+  }
+  
+  .payment-card h3 {
+    font-size: 0.85rem;
+    margin-bottom: 10px;
+  }
+  
+  .row {
+    font-size: 0.8rem;
+    margin-bottom: 8px;
+  }
+  
+  .total {
+    margin-top: 8px;
+    padding-top: 8px;
+  }
+  
+  .total .total-amount {
+    font-size: 0.95rem;
+  }
+  
+  .method-header {
+    margin-bottom: 10px;
+    font-size: 0.85rem;
+    gap: 8px;
+  }
+  
+  .method-detail {
+    padding: 8px 10px;
+    border-radius: 14px;
+  }
+  
+  .method-label {
+    gap: 6px;
+    font-size: 0.8rem;
+  }
+  
+  .method-label i {
+    font-size: 0.9rem;
+  }
+  
+  .method-price {
+    font-size: 0.85rem;
+  }
+  
+  .policy-card {
+    padding: 10px 12px;
+    border-radius: 16px;
+    font-size: 0.75rem;
+    gap: 8px;
+  }
+  
+  .pay-btn {
+    padding: 12px;
+    font-size: 0.85rem;
+    border-radius: 50px;
+  }
+  
+  .pay-btn i {
+    font-size: 0.85rem;
+  }
+  
+  .loading-icon-area {
+    margin-top: 16px;
+    padding: 6px 0;
+  }
+  
+  .loading-icon {
+    font-size: 0.9rem;
+  }
+  
+  .loading-text-icon {
+    font-size: 0.7rem;
+  }
+
+  .confirm-box {
+    max-width: 300px;
+    padding: 18px 16px;
+    border-radius: 24px;
+  }
+  
+  .confirm-box i {
+    font-size: 2.5rem;
+    padding: 10px;
+    margin-bottom: 10px;
+  }
+  
+  .confirm-box h2 {
+    font-size: 1.1rem;
+  }
+  
+  .confirm-box p {
+    font-size: 0.75rem;
+    margin-bottom: 16px;
+  }
+  
+  .confirm-actions {
+    gap: 8px;
+  }
+  
+  .cancel-btn, .confirm-btn {
+    padding: 8px;
+    font-size: 0.8rem;
+    border-radius: 40px;
+  }
+ 
+  .success-box {
+    max-width: 300px;
+    border-radius: 24px;
+  }
+  
+  .receipt-header {
+    padding: 12px 14px;
+  }
+  
+  .receipt-header h2 {
+    font-size: 1rem;
+  }
+  
+  .close-receipt {
+    width: 28px;
+    height: 28px;
+    font-size: 0.85rem;
+  }
+  
+  .receipt-body {
+    padding: 12px 14px;
+  }
+  
+  .receipt-logo {
+    margin-bottom: 12px;
+  }
+  
+  .receipt-logo-img {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .receipt-logo h3 {
+    font-size: 0.85rem;
+  }
+  
+  .receipt-logo p {
+    font-size: 0.6rem;
+  }
+  
+  .receipt-info {
+    padding: 8px 10px;
+    margin: 10px 0;
+    border-radius: 14px;
+  }
+  
+  .receipt-row {
+    font-size: 0.65rem;
+    margin-bottom: 5px;
+  }
+  
+  .receipt-items {
+    margin: 8px 0;
+  }
+  
+  .receipt-item {
+    font-size: 0.7rem;
+    padding: 5px 0;
+  }
+  
+  .receipt-total {
+    padding: 8px 0;
+  }
+  
+  .receipt-total span {
+    font-size: 0.75rem;
+  }
+  
+  .receipt-total strong {
+    font-size: 0.9rem;
+  }
+  
+  .receipt-footer {
+    padding: 8px;
+    margin-top: 10px;
+    border-radius: 14px;
+  }
+  
+  .receipt-footer i {
+    font-size: 1.1rem;
+  }
+  
+  .receipt-footer h4 {
+    font-size: 0.75rem;
+  }
+  
+  .receipt-footer p {
+    font-size: 0.6rem;
+  }
+  
+  .receipt-actions {
+    gap: 8px;
+    padding: 0 14px 14px;
+  }
+  
+  .print-btn, .done-btn {
+    padding: 8px;
+    font-size: 0.7rem;
+  }
+  
+  .toast-notification {
+    min-width: 220px;
+    max-width: 280px;
+    bottom: 16px;
+    border-radius: 40px;
+  }
+  
+  .toast-content {
+    padding: 8px 14px;
+    gap: 8px;
+  }
+  
+  .toast-icon {
+    font-size: 0.9rem;
+  }
+  
+  .toast-message {
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 360px) {
+  body {
+    padding: 0.6rem;
+  }
+  
+  .venue-header h2 {
+    font-size: 1rem;
+  }
+  
+  .venue-rating {
+    font-size: 0.7rem;
+  }
+  
+  .court-info h3 {
+    font-size: 0.85rem;
+  }
+  
+  .schedule-detail {
+    font-size: 0.7rem;
+  }
+  
+  .price-tag {
+    font-size: 0.8rem;
+  }
+  
+  .row {
+    font-size: 0.75rem;
+  }
+  
+  .total .total-amount {
+    font-size: 0.9rem;
+  }
+  
+  .method-label {
+    font-size: 0.75rem;
+  }
+  
+  .method-price {
+    font-size: 0.8rem;
+  }
+  
+  .confirm-box {
+    max-width: 280px;
+    padding: 16px 14px;
+  }
+  
+  .confirm-box i {
+    font-size: 2.2rem;
+    padding: 8px;
+  }
+  
+  .confirm-box h2 {
+    font-size: 1rem;
+  }
+  
+  .success-box {
+    max-width: 280px;
+  }
+  
+  .receipt-logo-img {
+    width: 45px;
+    height: 45px;
+  }
+  
+  .toast-notification {
+    min-width: 200px;
+    max-width: 260px;
+  }
+}
+
+@media (max-width: 768px) and (orientation: landscape) {
+  body {
+    padding: 0.75rem;
+  }
+  
+  .payment-container {
+    gap: 12px;
+  }
+  
+  .venue-card {
+    padding: 12px;
+  }
+  
+  .court-section {
+    margin-top: 12px;
+  }
+  
+  .schedule-item {
+    padding: 6px 10px;
+  }
+  
+  .confirm-box {
+    max-width: 400px;
+  }
+  
+  .success-box {
+    max-width: 380px;
+  }
+  
+  .receipt-body {
+    max-height: 60vh;
+    overflow-y: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  button, 
+  .add-schedule-btn,
+  .voucher-card,
+  .policy-card,
+  .pay-btn,
+  .cancel-btn,
+  .confirm-btn,
+  .print-btn,
+  .done-btn,
+  .close-receipt,
+  .back-button a {
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  
+  button:active,
+  .add-schedule-btn:active,
+  .voucher-card:active,
+  .policy-card:active,
+  .pay-btn:active,
+  .cancel-btn:active,
+  .confirm-btn:active,
+  .print-btn:active,
+  .done-btn:active {
+    transform: scale(0.97);
+    transition: transform 0.05s ease;
+  }
+  
+  input, 
+  button, 
+  select, 
+  textarea {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  * {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+}
+
+@media print {
+  .back-button,
+  .pay-btn,
+  .voucher-card,
+  .payment-method-card,
+  .policy-card,
+  .confirm-overlay,
+  .success-overlay,
+  .toast-notification,
+  .receipt-actions {
+    display: none !important;
+  }
+  
+  .success-box {
+    position: relative !important;
+    transform: none !important;
+    box-shadow: none !important;
+    margin: 0 auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+  
+  .receipt-header,
+  .receipt-body,
+  .receipt-footer {
+    background: white !important;
+    color: black !important;
+  }
+  
+  body {
+    background: white !important;
+    padding: 0 !important;
+  }
+}
